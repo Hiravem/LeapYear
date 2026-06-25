@@ -1,0 +1,14 @@
+E:\git\LeapYear\bin\Debug\net10.0\LeapYear.exe
+E:\git\LeapYear\bin\Debug\net10.0\LeapYear.deps.json
+E:\git\LeapYear\bin\Debug\net10.0\LeapYear.runtimeconfig.json
+E:\git\LeapYear\bin\Debug\net10.0\LeapYear.dll
+E:\git\LeapYear\bin\Debug\net10.0\LeapYear.pdb
+E:\git\LeapYear\obj\Debug\net10.0\LeapYear.GeneratedMSBuildEditorConfig.editorconfig
+E:\git\LeapYear\obj\Debug\net10.0\LeapYear.AssemblyInfoInputs.cache
+E:\git\LeapYear\obj\Debug\net10.0\LeapYear.AssemblyInfo.cs
+E:\git\LeapYear\obj\Debug\net10.0\LeapYear.csproj.CoreCompileInputs.cache
+E:\git\LeapYear\obj\Debug\net10.0\LeapYear.dll
+E:\git\LeapYear\obj\Debug\net10.0\refint\LeapYear.dll
+E:\git\LeapYear\obj\Debug\net10.0\LeapYear.pdb
+E:\git\LeapYear\obj\Debug\net10.0\LeapYear.genruntimeconfig.cache
+E:\git\LeapYear\obj\Debug\net10.0\ref\LeapYear.dll
